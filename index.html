@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>ANSI Text Tool</title>
+        <link rel="stylesheet" href="/style.css">
+        <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+        <script src="/script.js"></script>
+    </head>
+    <body>
+        <h1>ANSI Text Tool</h1>
+        <br>
+        <div id="text">
+            <p id="text-input-label"><sb>Input Text</sb></p>
+            <input type="text" id="text-input" class="accent-border-s" value="Your Text Here">
+        </div>
+        <div id="text-modifiers">
+            <p id="text-modifiers-label" class="noselect"><sb>Text Modifiers</sb></p>
+            <div id="modifiers-row">
+                <div class="modifier-option">
+                    <input class="checkbox" type="checkbox" id="bold">
+                    <p class="modifier-option-label" class="noselect">Bold</p>
+                </div>
+                <div class="modifier-option">
+                    <input class="checkbox" type="checkbox" id="italic">
+                    <p class="modifier-option-label" class="noselect">Italic</p>
+                </div>
+                <div class="modifier-option">
+                    <input class="checkbox" type="checkbox" id="underline">
+                    <p class="modifier-option-label" class="noselect">Underline</p>
+                </div>
+                <div class="modifier-option">
+                    <input class="checkbox" type="checkbox" id="strikethrough">
+                    <p class="modifier-option-label" class="noselect">Strikethrough</p>
+                </div>
+            </div>
+        </div>
+        <div id="fg-colours">
+            <p id="fg-colours-label" class="noselect"><sb>Text Colour</sb><sml class="sml-l-ma">(Left-click for foreground, right-click for background.)</sml></p>
+            <div id="fg-colours-array"></div>
+            <p id="colours-preview">Foreground Colour: <fgcp class="lrg-l-ma lrg-r-ma"></fgcp> Background Colour: <bgcp></bgcp></p>
+        </div>
+        <br><br>
+        <div id="escape-selector">
+            <p id="escape-label" class="noselect"><sb>Escape Character</sb></p>
+            <select id="escape">
+                <option>\x1b</option>
+                <option>\033</option>
+                <option>\u001b</option>
+            </select>
+        </div>
+        <br><br>
+        <div id="ending-selector">
+            <p id="ending-label" class="noselect"><sb>Include Ending Reset</sb></p>
+            <select id="ending">
+                <option>Yes</option>
+                <option>No</option>
+            </select>
+        </div>
+        <br><br><br>
+        <div id="preview">
+            <p id="text-preview-label"><sb>Preview</sb></p>
+            <p id="text-preview" class="accent-border-s"></p>
+        </div>
+        <br><br>
+        <div id="code">
+            <p id="text-code-label"><sb>Code</sb></p>
+            <p id="text-code" class="accent-border-s"></p>
+        </div>
+        <br><br><br><br><br><br><br>
+        <p>lostssss 2026, released under GPLv3</p>
+    </body>
+</html>
