@@ -436,7 +436,7 @@ function createCode() {
 
     let text = document.getElementById("text-input").value;
 
-    let code = [escape, "[", formatting, FGcolour, BGcolour, "m", text, reset].join("");
+    let code = [escape, "[", formatting, FGcolour, BGcolour, "m", text, reset].join("").replaceAll(";m", "m");
 
     document.getElementById("text-code").textContent = code;
 };
